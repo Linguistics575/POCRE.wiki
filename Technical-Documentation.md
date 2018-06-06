@@ -3,10 +3,15 @@
 This program compares a reference file to a hypothesis file, determines an approximate alignment of the text in chunks of about 80 characters, and prints the alignment to stdout in a format suitable for using as training data for the neural network:
 
 reference_line_1
+
 hypothesis_line_1
+
 [blank line]
+
 reference_line_2
+
 hypothesis_line_2
+
 [blank line]
 ...
 
