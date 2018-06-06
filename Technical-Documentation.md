@@ -2,19 +2,14 @@
 ## align.py
 This program compares a reference file to a hypothesis file, determines an approximate alignment of the text in chunks of about 80 characters, and prints the alignment to stdout in a format suitable for using as training data for the neural network:
 
-reference_line_1
-
+``reference_line_1
 hypothesis_line_1
 
-[blank line]
-
 reference_line_2
-
 hypothesis_line_2
 
-[blank line]
 ...
-
+``
 This code started out as Jimmy Bruno's wer.py (https://github.com/Linguistics575/575_OCR), which produces this alignment but is mainly meant to calculate word error rates. I adapted it to only do the alignment but align.py still contains remnants of Jimmy's original code that are probably not best suited for this new purpose. But it does work in its current form.
 
 ## Neural Models, Training...
