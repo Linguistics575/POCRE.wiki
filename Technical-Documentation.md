@@ -11,7 +11,7 @@ hypothesis_line_2
 
 ...
 ```
-This code started out as Jimmy Bruno's wer.py (https://github.com/Linguistics575/575_OCR), which produces this alignment but is mainly meant to calculate word error rates. I adapted it to only do the alignment but align.py still contains remnants of Jimmy's original code that are probably not best suited for this new purpose. But it does work in its current form.
+This code started out as Jimmy Bruno's wer.py (https://github.com/Linguistics575/575_OCR), which produces this alignment but is mainly meant to calculate word error rates. This adaptation of wer.py isolates the alignment task but align.py still contains remnants of Jimmy's original code that are probably not best suited for this new purpose. But it does work in its current form.
 
 ## Neural Models, Training...
 
