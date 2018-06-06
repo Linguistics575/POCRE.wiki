@@ -21,7 +21,7 @@ The comparison step happens per line, so it is assumed that the original and edi
 
 # Issues
 ## Command line interface
-Currently the only way to run this system is via the command line. We would eventually like this all of the code to be hosted on a server and accessible by http calls to give non-technical users an easier way to run it.
+Currently the only way to run this system is via the command line. We would eventually like all of this code to be hosted on a server and accessible by http calls to give non-technical users an easier way to run it.
 
 ## show_changes.py
 OCR systems often produce non-English or unusual characters in their output, so they're often present in the output of show_changes. The rtf format that show_changes produces doesn't display them correctly. I think the solution would be to specify a Unicode encoding for the RTF file, but at present I don't know how to or whether that's possible. -GP
