@@ -8,3 +8,5 @@ The system as a whole is run with the driver.sh script. There are two optional f
 sh driver.sh original_file output_file [--show-original] [--numbered] > your_output_file.rtf
 ```
 If original_file and output_file are not in the working directory, you will need to add the paths from the current directory to their locations.
+
+Future work will include a configuration file to modify training parameters.
