@@ -1,9 +1,6 @@
 # Installation
 Download the Github repository and follow the instructions for the dependencies.
 
-# Dependencies
-### tensorflow
-### python3
 # To Run
 The pretrained system as a whole is run with the driver.sh script. There are two optional flags: ```--show_original``` which displays the original text side by side with the edited text, and ```--numbered```, which includes line numbers. Once all the installation described above has been done, the following command will run the system:
 ```
