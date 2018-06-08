@@ -1,4 +1,6 @@
 # Installation
+Download the Github repository and follow the instructions for the dependencies.
+
 # Dependencies
 ### tensorflow
 ### python3
