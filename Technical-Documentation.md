@@ -42,10 +42,10 @@ The comparison step happens per line, so it is assumed that the original and edi
 Currently the only way to run this system is via the command line. We would eventually like all of the code to be hosted on a server and accessible by http calls to make it easier for non-technically experienced users to run it.
 
 ### show_changes.py
-OCR systems often produce non-English or unusual characters in their output, so they're often present in the output of show_changes. The rtf format that show_changes produces doesn't display them correctly. I think the solution would be to specify a Unicode encoding for the RTF file, but at present I don't know how to or whether that's possible. -GP
+OCR systems often produce non-English or unusual characters in their output, so such characters are often present in the output of show_changes. The rtf format that show_changes produces doesn't display them correctly. I think the solution would be to specify a Unicode encoding for the RTF file, but at present I don't know how to or whether that's possible. -GP
 
 ### align.py
-It's possible the last line of each file is being cut off? -GP
+Sometimes the last line of each file doesn't get printed. Hope to fix in the near future. -GP
 
 ### bidirect_enc_dynam_dec.py
 A lot of the parameters of model training, such as the number of training iterations, the number of additional edits permitted in the output, the batch size, the state size, the embedding size, the learning rate, and the location of the saved model, are currently hardcoded in the file. Future work will include making this information an argument in the model call, perhaps as a configuration file. 
